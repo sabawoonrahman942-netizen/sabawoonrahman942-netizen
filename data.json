@@ -1,11 +1,11 @@
 {
   "username": "sabawoonrahman942-netizen",
   "name": "FAZL RAHMAN SABAWOON ",
-  "generated_at": "Dec 12, 2026 09:56 UTC",
+  "generated_at": "Dec 13, 2026 02:03 UTC",
   "stats": {
-    "total_repos": 19,
+    "total_repos": 20,
     "total_stars": 76,
-    "total_commits": 161,
+    "total_commits": 164,
     "total_prs": 4,
     "followers": 28,
     "following": 26,
@@ -13,53 +13,41 @@
   },
   "languages": [
     {
-      "name": "Jupyter Notebook",
-      "pct": 48.5
+      "name": "Java",
+      "pct": 41.7
     },
     {
-      "name": "Java",
-      "pct": 16.1
+      "name": "Jupyter Notebook",
+      "pct": 33.3
     },
     {
       "name": "Python",
-      "pct": 9.9
+      "pct": 6.8
     },
     {
       "name": "TSQL",
-      "pct": 9.3
+      "pct": 6.4
     },
     {
       "name": "JavaScript",
-      "pct": 7.0
+      "pct": 4.8
     },
     {
       "name": "CSS",
-      "pct": 4.7
+      "pct": 4.0
     },
     {
       "name": "Other",
-      "pct": 4.4
+      "pct": 3.1
     }
   ],
   "streak": {
     "current": 0,
     "longest": 6,
-    "total_contributions": 184,
+    "total_contributions": 188,
     "active_year": 2026
   },
   "weeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-12-12",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-13",
-          "contributionCount": 0
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -1708,11 +1696,11 @@
         },
         {
           "date": "2026-12-09",
-          "contributionCount": 0
+          "contributionCount": 3
         },
         {
           "date": "2026-12-10",
-          "contributionCount": 0
+          "contributionCount": 1
         },
         {
           "date": "2026-12-11",
@@ -1720,6 +1708,14 @@
         },
         {
           "date": "2026-12-12",
+          "contributionCount": 0
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-13",
           "contributionCount": 0
         }
       ]
@@ -1737,7 +1733,7 @@
     0,
     14,
     25,
-    0
+    4
   ],
   "activity_month_labels": [
     "Jan 26",
