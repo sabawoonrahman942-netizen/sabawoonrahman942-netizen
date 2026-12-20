@@ -1,11 +1,11 @@
 {
   "username": "sabawoonrahman942-netizen",
   "name": "FAZL RAHMAN SABAWOON ",
-  "generated_at": "Dec 20, 2026 14:53 UTC",
+  "generated_at": "Dec 20, 2026 19:22 UTC",
   "stats": {
-    "total_repos": 16,
+    "total_repos": 17,
     "total_stars": 59,
-    "total_commits": 161,
+    "total_commits": 168,
     "total_prs": 4,
     "followers": 27,
     "following": 24,
@@ -14,37 +14,37 @@
   "languages": [
     {
       "name": "Java",
-      "pct": 44.1
+      "pct": 42.8
     },
     {
       "name": "Jupyter Notebook",
-      "pct": 31.8
+      "pct": 30.9
     },
     {
       "name": "Python",
-      "pct": 6.8
+      "pct": 6.6
     },
     {
       "name": "TSQL",
-      "pct": 6.1
+      "pct": 5.9
+    },
+    {
+      "name": "HTML",
+      "pct": 5.4
     },
     {
       "name": "JavaScript",
-      "pct": 4.6
-    },
-    {
-      "name": "CSS",
-      "pct": 3.8
+      "pct": 4.5
     },
     {
       "name": "Other",
-      "pct": 2.8
+      "pct": 3.9
     }
   ],
   "streak": {
-    "current": 0,
+    "current": 1,
     "longest": 4,
-    "total_contributions": 180,
+    "total_contributions": 188,
     "active_year": 2026
   },
   "weeks": [
@@ -1716,7 +1716,7 @@
       "contributionDays": [
         {
           "date": "2026-12-20",
-          "contributionCount": 0
+          "contributionCount": 8
         }
       ]
     }
@@ -1733,7 +1733,7 @@
     0,
     14,
     25,
-    18
+    26
   ],
   "activity_month_labels": [
     "Jan 26",
